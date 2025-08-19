@@ -1,0 +1,45 @@
+import java.util.Scanner;
+
+public class LabExer1 {
+
+    // Adds 5 to each value
+    public static void plusFive(double a, double b) {
+        System.out.printf("%.2f and %.2f%n", (a + 5), (b + 5));
+    }
+
+    // Multiplies each value by 2
+    public static void timesTwo(double a, double b) {
+        System.out.printf("%.2f and %.2f%n", (a * 2), (b * 2));
+    }
+
+    // Squares each number
+    public static void showSquared(double a, double b) {
+        System.out.printf("%.2f and %.2f%n", (a * a), (b * b));
+    }
+
+    // Computes percentage of first number relative to the second
+    public static void computePercent(double a, double b) {
+        double percent = (a / b) * 100;
+        System.out.printf("%.2f is %.0f percent of %.2f%n", a, percent, b);
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("Enter two numbers.");
+
+        System.out.print("\nFirst number: ");
+        double num1 = sc.nextDouble();
+
+        System.out.print("Second number: ");
+        double num2 = sc.nextDouble();
+
+        // Method calls
+        plusFive(num1, num2);
+        timesTwo(num1, num2);
+        showSquared(num1, num2);
+        computePercent(num1, num2);
+
+        sc.close();
+    }
+}
